@@ -3,6 +3,7 @@
 ## Version:
 
 * File readme.txt: `Stable tag`
+* The main file of the plugin
 
 ## Changelog
 
