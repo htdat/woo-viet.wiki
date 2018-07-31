@@ -8,8 +8,7 @@
 ## Changelog
 
 * Include the date of the new release
-* File readme.txt
-
+* File readme.md - https://github.com/htdat/woo-viet#changelog
 
 ## Features and Roadmaps: 
 
@@ -17,7 +16,7 @@
 
 ## Warnings
 
-* File README.md: `Stabe tag`
+* File readme.txt. 
 
 ## Release
 
