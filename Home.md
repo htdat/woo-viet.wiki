@@ -32,7 +32,7 @@ Detailed steps transferring a GitHub tag (aka [release](https://github.com/htdat
 
 * File readme.txt
 
-## Warnings
+## Warnings (Upgrade Notice)
 
 * File readme.txt. 
 
