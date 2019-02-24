@@ -20,8 +20,8 @@ Detailed steps transferring a GitHub tag (aka [release](https://github.com/htdat
 
 ## Version:
 
-* File readme.txt: `Stable tag`
-* The main file of the plugin
+* File readme.txt: `Stable tag`, `Tested up to` (WP Core version).
+* The main file of the plugin: `Version`, `WC tested up to`.
 
 ## Changelog
 
