@@ -20,27 +20,27 @@ Detailed steps transferring a GitHub tag (aka [release](https://github.com/htdat
 
 ## Version:
 
-* File readme.txt: `Stable tag`, `Tested up to` (WP Core version).
-* The main file of the plugin: `Version`, `WC tested up to`.
+- [ ] File readme.txt: `Stable tag`, `Tested up to` (WP Core version).
+- [ ] The main file of the plugin: `Version`, `WC tested up to`.
 
 ## Changelog
 
-* Include the date of the new release
-* File readme.md - https://github.com/htdat/woo-viet#changelog
+- [ ] Include the date of the new release
+- [ ] File readme.md - https://github.com/htdat/woo-viet#changelog
 
 ## Features and Roadmaps: 
 
-* File readme.txt
+- [ ] File readme.txt
 
 ## Warnings (Upgrade Notice)
 
-* File readme.txt. 
+- [ ] File readme.txt. 
 
 ## Release
 
-* Release on GitHub
-* Release on WordPress.org
+- [ ] Release on GitHub
+- [ ] Release on WordPress.org
 
 ## Translation 
 
-* Link: https://translate.wordpress.org/locale/vi/default/wp-plugins/woo-viet
+- [ ] Link: https://translate.wordpress.org/locale/vi/default/wp-plugins/woo-viet
