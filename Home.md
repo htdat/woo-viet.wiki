@@ -4,12 +4,13 @@ Detailed steps transferring a GitHub tag (aka [release](https://github.com/htdat
 
 ### Assume that we're updating from version 1.0 to 2.0: 
 
-1. In the local computer, run `svn co https://plugins.svn.wordpress.org/woo-viet`
-2. Copy the new version from GitHub to `tags/` folder like `tags/2.0`
-3. Run this to add it to SVN: `svn add tags/2.0`
-4. Delete the trunk folder: `svn rm trunk`
-5. Copy the new version to trunk: `svn cp tags/2.0 trunk`
-6. Commit to the SVN online folder: `svn ci -m 'Add tag 2.0 and replace trunk by tag 2.0'`  
+- [ ] 1. In the local computer, run `svn co https://plugins.svn.wordpress.org/woo-viet`
+- [ ] 2. Copy the new version from GitHub to `tags/` folder like `tags/2.0`
+- [ ] 3. Run this to add it to SVN: `svn add tags/2.0`
+- [ ] 4. Delete the trunk folder: `svn rm trunk`
+- [ ] 5. Copy the new version to trunk: `svn cp tags/2.0 trunk`
+- [ ] 6. Prepare WP.org password as it may be used in step 7
+- [ ] 7. Commit to the SVN online folder: `svn ci -m 'Add tag 2.0 and replace trunk by tag 2.0'`  
 
 ### Reference: 
 
